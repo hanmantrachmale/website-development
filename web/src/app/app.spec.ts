@@ -10,11 +10,12 @@ describe('App', () => {
     }).compileComponents();
   });
 
-  it('should render header and router outlet', async () => {
+  it('should render header, navigation menu and router outlet', async () => {
     const fixture = TestBed.createComponent(App);
     await fixture.whenStable();
     const el = fixture.nativeElement as HTMLElement;
     expect(el.querySelector('.shell-header')?.textContent).toContain('website-development');
+    expect(el.querySelectorAll('app-nav-menu nav a').length).toBe(3);
     expect(el.querySelector('router-outlet')).toBeTruthy();
   });
 });

@@ -1,4 +1,7 @@
-<header class="shell-header">{{ title() }}</header>
+<header class="shell-header">
+  {{ title() }}
+  <app-nav-menu [items]="navItems" />
+</header>
 <main>
   <router-outlet />
 </main>
