@@ -1,6 +1,6 @@
 # Frontend structure (web/)
 
-Angular 22, standalone components only (no NgModules). "Modules" are folder boundaries.
+Angular 22, standalone components only (no NgModules). "Modules" are folder boundaries. Routing is documented in [routing.md](routing.md).
 
 | Folder | Purpose |
 |---|---|
